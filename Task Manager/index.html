@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <meta name="description" content="A simple task manager for planning and tracking your work.">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Task Manager home">
+          <span class="brand-mark" aria-hidden="true">T</span>
+          <span>Task Manager</span>
+        </a>
+        <span class="student-chip">Student ID <strong id="student-id">YOUR_VISTULA_STUDENT_ID</strong></span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">YOUR WORKSPACE</p>
+        <h1 id="page-title">Task Manager</h1>
+        <p class="intro-copy">A little structure goes a long way. Capture what needs doing and keep moving.</p>
+      </section>
+
+      <section class="workspace" aria-label="Task workspace">
+        <section class="create-panel panel" aria-labelledby="create-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">GET STARTED</p>
+              <h2 id="create-heading">Add a task</h2>
+            </div>
+            <span class="plus-mark" aria-hidden="true">+</span>
+          </div>
+          <form id="task-form">
+            <label for="task-title">Task title <span aria-hidden="true">*</span></label>
+            <input id="task-title" name="title" type="text" maxlength="200" placeholder="e.g. Prepare project presentation" required>
+
+            <label for="task-description">Description <span class="optional">(optional)</span></label>
+            <textarea id="task-description" name="description" rows="3" placeholder="Add a few details to help you get started"></textarea>
+
+            <button id="task-submit" class="button button-primary" type="submit">Create task <span aria-hidden="true">→</span></button>
+          </form>
+        </section>
+
+        <section class="list-panel panel" aria-labelledby="list-heading">
+          <div class="list-header">
+            <div>
+              <p class="eyebrow">YOUR OVERVIEW</p>
+              <h2 id="list-heading">Tasks <span id="task-count" class="count-badge">0</span></h2>
+            </div>
+            <span class="list-caption">One step at a time</span>
+          </div>
+          <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+          <ul id="task-list" class="task-list" aria-label="Task list"></ul>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span>Keep your next step in sight.</span>
+        <a id="contribution-link" href="./contribution.html">Team contributions <span aria-hidden="true">↗</span></a>
+      </footer>
+    </main>
+
+    <dialog id="edit-dialog" class="edit-dialog" aria-labelledby="edit-heading">
+      <form id="edit-form" method="dialog">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MAKE A CHANGE</p>
+            <h2 id="edit-heading">Edit task</h2>
+          </div>
+          <button class="icon-button dialog-close" type="button" aria-label="Close edit form">×</button>
+        </div>
+        <label for="edit-title">Task title <span aria-hidden="true">*</span></label>
+        <input id="edit-title" name="title" type="text" maxlength="200" required>
+        <label for="edit-description">Description <span class="optional">(optional)</span></label>
+        <textarea id="edit-description" name="description" rows="4"></textarea>
+        <div class="dialog-actions">
+          <button class="button button-secondary dialog-cancel" type="button">Cancel</button>
+          <button class="button button-primary" type="submit">Save changes</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
