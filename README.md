@@ -2,7 +2,7 @@
 
 A lightweight task manager built with HTML, CSS, vanilla JavaScript, and the Supabase REST API. Tasks are stored in Supabase so they remain available after reloading the page. The individual application requirements are implemented here; the team-contribution files are expected to arrive from another student in a pull request.
 
-**Student ID:** `YOUR_VISTULA_STUDENT_ID` (replace this placeholder with your Vistula student ID)
+**Student ID:** `73588` 
 
 ## Technologies
 
@@ -34,8 +34,8 @@ A lightweight task manager built with HTML, CSS, vanilla JavaScript, and the Sup
 
    ```json
    {
-     "supabaseUrl": "https://YOUR_PROJECT_ID.supabase.co",
-     "supabasePublishableKey": "YOUR_PUBLISHABLE_KEY",
+     "supabaseUrl": https://ckxytihigwjasilhqwya.supabase.co
+     "supabasePublishableKey": sb_publishable_jbGfZv5JKkkVA_KLE2HjHA_3uv6IpUp
      "tableName": "tasks"
    }
    ```
@@ -59,9 +59,6 @@ or, if Python 3 is unavailable, use another simple static file server. Then visi
 3. Under **Build and deployment**, choose **Deploy from a branch**, select the branch containing the project (usually `main`) and the `/ (root)` folder, then save.
 4. Wait for GitHub Pages to finish publishing and open the URL it reports. The usual URL format is:
 
-   `https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME/`
-
-   For a repository named `YOUR_GITHUB_USERNAME.github.io`, the site is usually at `https://YOUR_GITHUB_USERNAME.github.io/`.
 5. Ensure `config.json` contains the real project URL and publishable key before evaluation. The app uses relative paths for its own files and supports hosting in a repository subdirectory.
 
 Do not consider the hosted app connected until you have configured real Supabase values and verified task operations on the published site.
@@ -79,8 +76,8 @@ Successful changes refresh the list from Supabase. Task titles and descriptions 
 
 Ask another student to contribute `contribution.html` and `contribution.json` through a pull request to this repository. Review and merge the pull request, then check that the contribution page works from the relative `contribution.html` link in the footer. Do not create these two contribution files in your own individual implementation.
 
-Pull Request URL 1 (contribution page): `ADD_PULL_REQUEST_URL_HERE`  
-Pull Request URL 2 (contribution data): `ADD_PULL_REQUEST_URL_HERE`
+Pull Request URL 1 (contribution page): tps://github.com/DaniyarTolubaev/Task-Manager-/pull/1 
+Pull Request URL 2 (contribution data): https://github.com/vistula-team-project-73495/vistula-task-manager/pull/1
 
 ## Student and deployment details to fill in
 
